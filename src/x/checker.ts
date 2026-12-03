@@ -159,7 +159,7 @@ async function checkPage(
 
 	while (Date.now() - startedAt < timeoutMs) {
 		await delay(500);
-		await Promise.all([...state.responseTasks]);
+		await Promise.all(state.responseTasks);
 		if (/\/(?:i\/flow\/login|login)(?:[/?#]|$)/.test(state.page.url())) {
 			throw new Error("Xの認証が切れています。authを再実行してください");
 		}
