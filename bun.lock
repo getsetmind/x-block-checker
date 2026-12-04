@@ -15,7 +15,7 @@
         "@yuu1111/knip-config": "2.1.0",
         "@yuu1111/oxc-config": "0.1.0",
         "@yuu1111/quality-check": "8.0.0",
-        "@yuu1111/tsconfig": "1.0.8",
+        "@yuu1111/tsconfig": "1.1.0",
         "knip": "^6.48.0",
         "oxlint": "1.96.0",
         "typescript": "^7.0.2",
@@ -225,7 +225,7 @@
 
     "@yuu1111/quality-check": ["@yuu1111/quality-check@8.0.0", "", { "dependencies": { "oxc-parser": "~0.161.0" }, "bin": { "quality-check": "bin/cli.js" } }, "sha512-mEbK+Vm5ggPt8ZC49ojz/neUlcDVnmfXo8fISAFUCBnQ3A7E9G9/9NLoncPtYmti4n7zcew1MWnHC4BG8RUVVA=="],
 
-    "@yuu1111/tsconfig": ["@yuu1111/tsconfig@1.0.8", "", {}, "sha512-huHlqcnLZ//Vl+dOBq1OB4zgyIZhcwjcaF+pJTfZmmrsdVQC7fJA1anB/N/+6qtBappM4HGhu1K65ugDbzg64w=="],
+    "@yuu1111/tsconfig": ["@yuu1111/tsconfig@1.1.0", "", {}, "sha512-v7PinbQ5qup8rD/QsrwMD3M0227lG72JBVdO6P59t5V0KhoPznfGa5WeLubr+n1AWLNA4ERf7ZuCccxwYRJDfQ=="],
 
     "ansi-regex": ["ansi-regex@6.6.0", "", {}, "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g=="],
 
