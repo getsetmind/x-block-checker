@@ -18,7 +18,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"puppeteer-core": "25.19.0"
+		"puppeteer-core": "26.0.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
