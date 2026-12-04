@@ -11,7 +11,7 @@
         "@biomejs/biome": "2.6.8",
         "@types/bun": "^1.4.5",
         "@types/node": "^26.6.6",
-        "@yuu1111/biome-config": "2.2.9",
+        "@yuu1111/biome-config": "3.0.0",
         "@yuu1111/knip-config": "2.1.0",
         "@yuu1111/oxc-config": "0.1.0",
         "@yuu1111/quality-check": "8.0.0",
@@ -217,7 +217,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "@yuu1111/biome-config": ["@yuu1111/biome-config@2.2.9", "", {}, "sha512-dnGMDzvaYkMCbxEkOnlIKp6HyqlNaVQcIALfZr32L6XucvRPEvvU1I1tb0yFmjQFWYmycnSOwbbmVF4Ana65RQ=="],
+    "@yuu1111/biome-config": ["@yuu1111/biome-config@3.0.0", "", {}, "sha512-KQzq5h/O70Z3w8pjUNswUthqnDS4wtszph+YO6LikJjN/utiCzYctUNSQS9aD1/c/LD21+QqmdRF5BtMBZOPtA=="],
 
     "@yuu1111/knip-config": ["@yuu1111/knip-config@2.1.0", "", { "peerDependencies": { "knip": ">=5.0.0" }, "optionalPeers": ["knip"] }, "sha512-i/mImQSWmkEvli5yYq1TY89KFqfQPtgvMfpQgshJDjcdf/f06GxENrXlS8+rM5u6hqG11bZabI0ec/HCCIZwtg=="],
 
