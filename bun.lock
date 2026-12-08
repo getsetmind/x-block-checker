@@ -13,7 +13,7 @@
         "@types/node": "^26.6.11",
         "@yuu1111/biome-config": "3.1.0",
         "@yuu1111/knip-config": "2.1.0",
-        "@yuu1111/oxc-config": "0.2.0",
+        "@yuu1111/oxc-config": "0.3.0",
         "@yuu1111/quality-check": "8.0.0",
         "@yuu1111/tsconfig": "1.1.0",
         "knip": "^6.51.1",
@@ -223,7 +223,7 @@
 
     "@yuu1111/knip-config": ["@yuu1111/knip-config@2.1.0", "", { "peerDependencies": { "knip": ">=5.0.0" }, "optionalPeers": ["knip"] }, "sha512-i/mImQSWmkEvli5yYq1TY89KFqfQPtgvMfpQgshJDjcdf/f06GxENrXlS8+rM5u6hqG11bZabI0ec/HCCIZwtg=="],
 
-    "@yuu1111/oxc-config": ["@yuu1111/oxc-config@0.2.0", "", { "peerDependencies": { "oxfmt": ">=0.74.0", "oxlint": ">=1.89.0" }, "optionalPeers": ["oxfmt", "oxlint"] }, "sha512-mKvZRemOGcLV4BPotZ9gtucDZiDSEb+QCKGbEd5NcKP++5FkFHMQNhKcRLdpo8FTk2N62+gDzB9T329ZJcyuJg=="],
+    "@yuu1111/oxc-config": ["@yuu1111/oxc-config@0.3.0", "", { "peerDependencies": { "oxfmt": ">=0.74.0", "oxlint": ">=1.89.0" }, "optionalPeers": ["oxfmt", "oxlint"] }, "sha512-XuG8KE+EZ3MhNwl56IzPL6X6jR3gRZ/jixGFK5vkZPF1XwyjeGKuWZtayxwauoc5Ei+DWRoXijFYawQAtkjaMw=="],
 
     "@yuu1111/quality-check": ["@yuu1111/quality-check@8.0.0", "", { "dependencies": { "oxc-parser": "~0.161.0" }, "bin": { "quality-check": "bin/cli.js" } }, "sha512-mEbK+Vm5ggPt8ZC49ojz/neUlcDVnmfXo8fISAFUCBnQ3A7E9G9/9NLoncPtYmti4n7zcew1MWnHC4BG8RUVVA=="],
 

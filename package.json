@@ -26,7 +26,7 @@
 		"@types/node": "^26.6.11",
 		"@yuu1111/biome-config": "3.1.0",
 		"@yuu1111/knip-config": "2.1.0",
-		"@yuu1111/oxc-config": "0.2.0",
+		"@yuu1111/oxc-config": "0.3.0",
 		"@yuu1111/quality-check": "8.0.0",
 		"@yuu1111/tsconfig": "1.1.0",
 		"knip": "^6.51.1",
