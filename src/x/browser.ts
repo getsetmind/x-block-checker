@@ -29,6 +29,8 @@ export function ignoredDefaultBrowserArgs(
 }
 
 /**
+ * 認証済みのブラウザとページを使って指定の処理を実行する
+ *
  * @typeParam T - 認証済みセッションでの処理結果
  * @param config - 解決済みの実行時設定
  * @param action - 認証済みブラウザとページを利用する処理

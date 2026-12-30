@@ -9,6 +9,8 @@ export interface OutputOptions {
 }
 
 /**
+ * ブロック判定結果の保存先を返す
+ *
  * @param outputDir - 出力先のルート
  * @returns checkコマンドの結果ファイル
  */
@@ -26,6 +28,8 @@ export function checkPaths(outputDir: string): {
 }
 
 /**
+ * 取得済みのアカウント一覧の保存先を返す
+ *
  * @param outputDir - 出力先のルート
  * @param kind - 一覧種別
  * @returns 全件取得済みの一覧ファイル
@@ -42,6 +46,8 @@ export function listPaths(
 }
 
 /**
+ * 一覧の取得途中に使うファイルのパスを返す
+ *
  * @param outputDir - 出力先のルート
  * @param kind - 一覧種別
  * @returns 取得途中だけに存在するファイル

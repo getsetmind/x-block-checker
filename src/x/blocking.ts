@@ -125,6 +125,8 @@ interface BlockingReadOptions {
 }
 
 /**
+ * 自分がブロックしているアカウントの一覧を取得する
+ *
  * @param page - ブロック一覧の取得に使うページ
  * @param timeoutMs - ページ遷移と通信の待機上限（ミリ秒）
  * @param options - 再開情報、進捗通知、取得ページ数の上限

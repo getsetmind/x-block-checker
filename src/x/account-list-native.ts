@@ -25,6 +25,8 @@ export type NativeAccountListPage = AccountListPage & {
 };
 
 /**
+ * ブラウザの一覧リクエストに再開用カーソルを指定してページを取得する
+ *
  * @param page - 認証済みのブラウザページ
  * @param pageUrl - 一覧の表示URL
  * @param cursor - 再開するページのカーソル

@@ -11,6 +11,8 @@ import type {
 } from "./types";
 
 /**
+ * 全件取得したアカウント一覧を保存する
+ *
  * @param outputDir - 保存先ディレクトリ
  * @param snapshot - 全件取得済みの一覧
  * @param kind - 保存対象の一覧種別
@@ -218,6 +220,8 @@ function isCheckpoint(value: unknown): value is AccountListCheckpoint {
 }
 
 /**
+ * 一覧の再開情報を読み込んで検証する
+ *
  * @param outputDir - 保存先ディレクトリ
  * @param kind - 保存対象の一覧種別
  * @returns 検証済みの再開情報、保存ファイルがなければundefined
@@ -256,6 +260,8 @@ export async function readAccountListCheckpoint(
 }
 
 /**
+ * 一覧の取得を再開するための進捗を保存する
+ *
  * @param outputDir - 保存先ディレクトリ
  * @param progress - 再開可能な取得進捗
  * @param kind - 保存対象の一覧種別

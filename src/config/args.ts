@@ -29,6 +29,8 @@ export interface CliOptions {
 }
 
 /**
+ * アカウント一覧を取得するコマンドか判定する
+ *
  * @param value - 判定するコマンド名
  * @returns アカウント一覧取得コマンドならtrue、それ以外はfalse
  */

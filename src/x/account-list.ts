@@ -318,6 +318,8 @@ function accountListReadError(): Error {
 }
 
 /**
+ * アカウント一覧をページ単位で取得する
+ *
  * @param page - 一覧取得に使うページ
  * @param timeoutMs - ページ遷移と通信の待機上限（ミリ秒）
  * @param options - 一覧種別のアダプターと再開・進捗通知・取得上限の設定

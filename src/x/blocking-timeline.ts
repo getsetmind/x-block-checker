@@ -12,6 +12,8 @@ function record(value: unknown): Record<string, unknown> {
 }
 
 /**
+ * ブロック一覧の応答からアカウントと次のカーソルを抽出する
+ *
  * @param payload - ブロック一覧のGraphQLレスポンス
  * @returns 抽出したアカウントと次のカーソル（終端確認済みならnull）
  */

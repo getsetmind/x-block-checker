@@ -109,6 +109,8 @@ function readEntries(entries: unknown[]): {
 }
 
 /**
+ * タイムラインの命令からアカウントと次のカーソルを抽出する
+ *
  * @param instructions - GraphQLタイムラインの命令一覧
  * @returns 抽出したアカウントと次のカーソル（終端確認済みならnull）
  */

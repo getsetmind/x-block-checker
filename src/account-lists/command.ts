@@ -140,6 +140,8 @@ async function collectList(
 }
 
 /**
+ * アカウント一覧の取得コマンドを実行する
+ *
  * @param options - 一覧取得コマンドの引数
  * @param config - 解決済みの実行設定
  * @returns 全件取得済みなら終了コード0、取得途中なら2

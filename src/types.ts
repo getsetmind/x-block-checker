@@ -1,6 +1,5 @@
 /**
  * 判定状態の一覧
- * 表示と保存の順序を固定するため配列で定義する
  */
 export const statuses = [
 	"blocked",
@@ -61,7 +60,6 @@ export const visibilityLabels = {
 
 /**
  * プロフィールから抽出した関係
- * blockedByは相手からのブロック、blockingは自分からのブロックを表す
  */
 export interface Relationship {
 	username: string;

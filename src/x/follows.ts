@@ -105,6 +105,8 @@ function followAdapter(
 }
 
 /**
+ * フォロー一覧またはフォロワー一覧を取得する
+ *
  * @param page - フォロー・フォロワー一覧の取得に使うページ
  * @param timeoutMs - ページ遷移と通信の待機上限（ミリ秒）
  * @param options - 一覧種別、本人の識別情報、再開・進捗通知・取得上限の設定

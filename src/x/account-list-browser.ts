@@ -64,6 +64,8 @@ async function accountOwnerId(browser: Browser): Promise<string> {
 }
 
 /**
+ * 認証済みブラウザで指定されたアカウント一覧を取得する
+ *
  * @param config - 解決済みの実行時設定
  * @param options - 一覧の種類とアカウントに紐付く再開情報
  * @returns ログインアカウントIDを含む一覧の取得結果と再開可能な進捗
