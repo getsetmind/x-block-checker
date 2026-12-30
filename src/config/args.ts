@@ -5,12 +5,7 @@ import { type RelationshipMode, relationshipModes } from "../types";
  * CLIサブコマンド
  */
 export type Command =
-	| "auth"
-	| "check"
-	| AccountListKind
-	| "doctor"
-	| "init"
-	| "help";
+	"auth" | "check" | AccountListKind | "doctor" | "init" | "help";
 
 /**
  * 解析済みのCLI引数

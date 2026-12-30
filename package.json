@@ -18,19 +18,19 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"puppeteer-core": "26.0.0"
+		"puppeteer-core": "^26.3.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
-		"@types/bun": "^1.4.5",
-		"@types/node": "^26.6.11",
-		"@yuu1111/biome-config": "3.1.0",
-		"@yuu1111/knip-config": "2.1.0",
-		"@yuu1111/oxc-config": "0.2.0",
-		"@yuu1111/quality-check": "8.0.0",
-		"@yuu1111/tsconfig": "1.1.0",
-		"knip": "^6.51.1",
-		"oxlint": "1.96.0",
-		"typescript": "^7.0.2"
+		"@biomejs/biome": "^2.6.12",
+		"@types/bun": "^1.5.0",
+		"@types/node": "^26.6.12",
+		"@yuu1111/biome-config": "^3.1.0",
+		"@yuu1111/knip-config": "^2.1.0",
+		"@yuu1111/oxc-config": "^0.3.0",
+		"@yuu1111/quality-check": "^8.2.0",
+		"@yuu1111/tsconfig": "^1.1.0",
+		"knip": "^6.59.0",
+		"oxlint": "^1.100.0",
+		"typescript": "^7.1.2"
 	}
 }
